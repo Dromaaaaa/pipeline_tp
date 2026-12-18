@@ -9,3 +9,5 @@ jobs:
       - uses: actions/checkout@v6
       - name: Verifier la balise title
         run: grep -q "<title>" index.html
+      - name: Verifier que la page n'est pas vide
+        run: test -s index.html
