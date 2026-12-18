@@ -1,0 +1,11 @@
+name: CI
+on:
+  push:
+    branches: [main]
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verifier la balise title
+        run: grep -q "<title>" index.html
